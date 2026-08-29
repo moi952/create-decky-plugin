@@ -1,0 +1,28 @@
+{
+  "name": "@moi952/create-decky-plugin",
+  "version": "0.1.0",
+  "description": "Scaffold a new Decky Loader plugin from the decky-template repo (settings page, i18n, self-update, release pipeline).",
+  "type": "module",
+  "bin": {
+    "create-decky-plugin": "./index.js"
+  },
+  "files": [
+    "index.js"
+  ],
+  "keywords": [
+    "decky",
+    "plugin",
+    "steam-deck",
+    "template",
+    "create"
+  ],
+  "author": "moi952",
+  "license": "BSD-3-Clause",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moi952/create-decky-plugin.git"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
